@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="578" height="169" viewBox="0 0 578 169" role="img" xml:space="preserve">
+<title>$ whoami
+troy
+$ column -x ~/.focus
+linux kernel  risc-v  arm  firmware  opensbi  u-boot  embedded</title>
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace;font-size:14px;white-space:pre}</style>
+<rect x="0.5" y="0.5" width="577" height="168" rx="8" fill="#0d1117" stroke="#30363d"/>
+<line x1="0.5" y1="34" x2="577.5" y2="34" stroke="#30363d"/>
+<circle cx="20" cy="17" r="6" fill="#ff5f56"/>
+<circle cx="40" cy="17" r="6" fill="#ffbd2e"/>
+<circle cx="60" cy="17" r="6" fill="#27c93f"/>
+<text x="289.0" y="22" fill="#8b949e" text-anchor="middle" style="font-size:12px">troy@github: ~</text>
+<text x="20.0" y="62" textLength="126.0" lengthAdjust="spacing" opacity="0"><tspan fill="#7ee787">troy@github</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#79c0ff">~</tspan><tspan fill="#c9d1d9">$ </tspan><set attributeName="opacity" to="1" begin="0.00s" fill="freeze"/></text>
+<text x="146.0" y="62" fill="#c9d1d9" opacity="0">w<set attributeName="opacity" to="1" begin="0.90s" fill="freeze"/></text>
+<text x="154.4" y="62" fill="#c9d1d9" opacity="0">h<set attributeName="opacity" to="1" begin="0.99s" fill="freeze"/></text>
+<text x="162.8" y="62" fill="#c9d1d9" opacity="0">o<set attributeName="opacity" to="1" begin="1.13s" fill="freeze"/></text>
+<text x="171.2" y="62" fill="#c9d1d9" opacity="0">a<set attributeName="opacity" to="1" begin="1.25s" fill="freeze"/></text>
+<text x="179.6" y="62" fill="#c9d1d9" opacity="0">m<set attributeName="opacity" to="1" begin="1.32s" fill="freeze"/></text>
+<text x="188.0" y="62" fill="#c9d1d9" opacity="0">i<set attributeName="opacity" to="1" begin="1.39s" fill="freeze"/></text>
+<text x="20.0" y="83" textLength="33.6" lengthAdjust="spacing" opacity="0"><tspan fill="#c9d1d9">troy</tspan><set attributeName="opacity" to="1" begin="1.84s" fill="freeze"/></text>
+<text x="20.0" y="104" textLength="126.0" lengthAdjust="spacing" opacity="0"><tspan fill="#7ee787">troy@github</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#79c0ff">~</tspan><tspan fill="#c9d1d9">$ </tspan><set attributeName="opacity" to="1" begin="2.12s" fill="freeze"/></text>
+<text x="146.0" y="104" fill="#c9d1d9" opacity="0">c<set attributeName="opacity" to="1" begin="2.62s" fill="freeze"/></text>
+<text x="154.4" y="104" fill="#c9d1d9" opacity="0">o<set attributeName="opacity" to="1" begin="2.70s" fill="freeze"/></text>
+<text x="162.8" y="104" fill="#c9d1d9" opacity="0">l<set attributeName="opacity" to="1" begin="2.82s" fill="freeze"/></text>
+<text x="171.2" y="104" fill="#c9d1d9" opacity="0">u<set attributeName="opacity" to="1" begin="2.93s" fill="freeze"/></text>
+<text x="179.6" y="104" fill="#c9d1d9" opacity="0">m<set attributeName="opacity" to="1" begin="3.06s" fill="freeze"/></text>
+<text x="188.0" y="104" fill="#c9d1d9" opacity="0">n<set attributeName="opacity" to="1" begin="3.16s" fill="freeze"/></text>
+<text x="204.8" y="104" fill="#c9d1d9" opacity="0">-<set attributeName="opacity" to="1" begin="3.42s" fill="freeze"/></text>
+<text x="213.2" y="104" fill="#c9d1d9" opacity="0">x<set attributeName="opacity" to="1" begin="3.54s" fill="freeze"/></text>
+<text x="230.0" y="104" fill="#c9d1d9" opacity="0">~<set attributeName="opacity" to="1" begin="3.76s" fill="freeze"/></text>
+<text x="238.4" y="104" fill="#c9d1d9" opacity="0">/<set attributeName="opacity" to="1" begin="3.97s" fill="freeze"/></text>
+<text x="246.8" y="104" fill="#c9d1d9" opacity="0">.<set attributeName="opacity" to="1" begin="4.11s" fill="freeze"/></text>
+<text x="255.2" y="104" fill="#c9d1d9" opacity="0">f<set attributeName="opacity" to="1" begin="4.22s" fill="freeze"/></text>
+<text x="263.6" y="104" fill="#c9d1d9" opacity="0">o<set attributeName="opacity" to="1" begin="4.32s" fill="freeze"/></text>
+<text x="272.0" y="104" fill="#c9d1d9" opacity="0">c<set attributeName="opacity" to="1" begin="4.38s" fill="freeze"/></text>
+<text x="280.4" y="104" fill="#c9d1d9" opacity="0">u<set attributeName="opacity" to="1" begin="4.46s" fill="freeze"/></text>
+<text x="288.8" y="104" fill="#c9d1d9" opacity="0">s<set attributeName="opacity" to="1" begin="4.55s" fill="freeze"/></text>
+<text x="20.0" y="125" textLength="520.8" lengthAdjust="spacing" opacity="0"><tspan fill="#c9d1d9">linux kernel  risc-v  arm  firmware  opensbi  u-boot  embedded</tspan><set attributeName="opacity" to="1" begin="4.97s" fill="freeze"/></text>
+<text x="20.0" y="146" textLength="126.0" lengthAdjust="spacing" opacity="0"><tspan fill="#7ee787">troy@github</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#79c0ff">~</tspan><tspan fill="#c9d1d9">$ </tspan><set attributeName="opacity" to="1" begin="5.25s" fill="freeze"/></text>
+<rect x="146.0" y="50" width="8.4" height="17" fill="#c9d1d9"><animate attributeName="x" calcMode="discrete" values="146.0;154.4;162.8;171.2;179.6;188.0;196.4;146.0;154.4;162.8;171.2;179.6;188.0;196.4;204.8;213.2;221.6;230.0;238.4;246.8;255.2;263.6;272.0;280.4;288.8;297.2;146.0" keyTimes="0.0000;0.1711;0.1889;0.2141;0.2385;0.2511;0.2644;0.4030;0.4980;0.5123;0.5353;0.5568;0.5817;0.6011;0.6262;0.6508;0.6733;0.6886;0.7144;0.7544;0.7810;0.8031;0.8206;0.8321;0.8472;0.8655;0.9981" dur="5.26s" fill="freeze"/><animate attributeName="y" calcMode="discrete" values="50;50;50;50;50;50;50;92;92;92;92;92;92;92;92;92;92;92;92;92;92;92;92;92;92;92;134" keyTimes="0.0000;0.1711;0.1889;0.2141;0.2385;0.2511;0.2644;0.4030;0.4980;0.5123;0.5353;0.5568;0.5817;0.6011;0.6262;0.6508;0.6733;0.6886;0.7144;0.7544;0.7810;0.8031;0.8206;0.8321;0.8472;0.8655;0.9981" dur="5.26s" fill="freeze"/><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.5" dur="1.06s" repeatCount="indefinite"/></rect>
+</svg>
