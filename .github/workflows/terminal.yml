@@ -1,0 +1,36 @@
+name: terminal
+
+on:
+  # regenerate whenever the session, the fake home or the generator changes
+  push:
+    branches:
+    - main
+    paths:
+    - profile/**
+    - scripts/terminal_svg.py
+    - .github/workflows/terminal.yml
+
+  # allows to manually run the job at any time
+  workflow_dispatch:
+
+jobs:
+  generate:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: generate terminal.svg from profile/
+        run: python3 scripts/terminal_svg.py -o dist/terminal.svg
+
+      # the content will be available at https://raw.githubusercontent.com/<github_user>/<repository>/terminal/terminal.svg
+      - name: push terminal.svg to the terminal branch
+        uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: terminal
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
